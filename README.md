@@ -60,7 +60,7 @@ You are done, skip the following "Add" step.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleObjC-startup to your project.
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleObjC-startup to your project.
 As long as your sources are using `#import "import-private.h"` and your headers use `#import "import.h"`, there will nothing more to do:
 
 ``` sh
@@ -116,14 +116,14 @@ target_link_libraries( ${PROJECT_NAME} PUBLIC MulleObjC-startup)
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleObjC-startup and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleObjC-startup and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
    https://github.com/mulle-objc/MulleObjC-startup/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 
 #### Requirements
