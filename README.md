@@ -103,6 +103,34 @@ include( FetchContent)
 
 include_directories( SYSTEM "${CMAKE_BINARY_DIR}/include")
 
+set( MULLE__CORE_TAG "master" CACHE STRING "branch or tag to fetch mulle-core from")
+
+FetchContent_Declare( MULLE__CORE
+   GIT_REPOSITORY https://github.com/mulle-core/mulle-core.git
+   GIT_TAG        "${MULLE__CORE_TAG}")
+FetchContent_MakeAvailable( MULLE__CORE)
+
+set( MULLE__CORE__ALL__LOAD_TAG "master" CACHE STRING "branch or tag to fetch mulle-core-all-load from")
+
+FetchContent_Declare( MULLE__CORE__ALL__LOAD
+   GIT_REPOSITORY https://github.com/mulle-core/mulle-core-all-load.git
+   GIT_TAG        "${MULLE__CORE__ALL__LOAD_TAG}")
+FetchContent_MakeAvailable( MULLE__CORE__ALL__LOAD)
+
+set( MULLE__OBJC__RUNTIME_TAG "master" CACHE STRING "branch or tag to fetch mulle-objc-runtime from")
+
+FetchContent_Declare( MULLE__OBJC__RUNTIME
+   GIT_REPOSITORY https://github.com/mulle-objc/mulle-objc-runtime.git
+   GIT_TAG        "${MULLE__OBJC__RUNTIME_TAG}")
+FetchContent_MakeAvailable( MULLE__OBJC__RUNTIME)
+
+set( MULLE__OBJC__DEBUG_TAG "master" CACHE STRING "branch or tag to fetch mulle-objc-debug from")
+
+FetchContent_Declare( MULLE__OBJC__DEBUG
+   GIT_REPOSITORY https://github.com/mulle-objc/mulle-objc-debug.git
+   GIT_TAG        "${MULLE__OBJC__DEBUG_TAG}")
+FetchContent_MakeAvailable( MULLE__OBJC__DEBUG)
+
 set( MULLEOBJC__STARTUP_TAG "master" CACHE STRING "branch or tag to fetch MulleObjC-startup from")
 
 FetchContent_Declare( MULLEOBJC__STARTUP
