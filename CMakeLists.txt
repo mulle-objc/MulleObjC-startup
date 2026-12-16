@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleObjC-startup VERSION 0.23.0 LANGUAGES C)
+project( MulleObjC-startup VERSION 0.23.1 LANGUAGES C)
 
 # MulleObjC-startup is a force-linkable initialization library: its
 # atinit/atexit constructors must be whole-archived into every consumer, even
